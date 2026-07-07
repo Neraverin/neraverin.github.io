@@ -1,0 +1,8 @@
+title: Salykin Vladimir
+description: Салыкин Владимир — управление проектами и продуктами
+lang: ru
+timezone: Europe/Moscow
+theme: minima
+permalink: /:year/:month/:title/
+plugins:
+  - jekyll-feed
